@@ -1,0 +1,16 @@
+name = "email-worker"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "email-db"
+database_id = "c7bf1940-0498-4536-80fa-682bff40ea50"
+
+[vars]
+ADMIN_TOKEN = "Lo6UjS5sEv9gjz"
+API_TOKEN = "jh1eAIkDOI2itB"
+FORWARD_TO = "ql2494666834@gmail.com"
+
+[triggers]
+crons = ["0 * * * *"] # 每小时执行一次，检查并清理超过48小时的数据
